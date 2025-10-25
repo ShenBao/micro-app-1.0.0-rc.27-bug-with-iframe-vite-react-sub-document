@@ -117,7 +117,7 @@ const MicroAppPage = () => {
             ? "http://localhost:9001/fe-micro-app/"
             : "/fe-micro-app/index.html"
         }
-        iframe
+        // iframe
       ></micro-app>
     </div>
   );

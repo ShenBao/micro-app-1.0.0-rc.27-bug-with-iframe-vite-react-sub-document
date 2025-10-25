@@ -1,5 +1,7 @@
 # README
 
+> **apps/fe-micro-app 改为 iife 模式**
+
 [@micro-zoe/micro-app](https://jd-opensource.github.io/micro-app/docs.html#/)@1.0.0-rc.27 在 iframe 沙箱下，子应用的 document.body 存在逃逸，具体如图；
 
 [vite作为子应用只需切换到iframe沙箱](https://jd-opensource.github.io/micro-app/docs.html#/zh-cn/framework/vite)
